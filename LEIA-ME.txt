@@ -1,0 +1,11 @@
+LOBO-GUARÁ NO CERRADO
+1. Instale o Node.js (nodejs.org) em UM computador (o "servidor").
+2. Nesta pasta rode:  node server.js   (no Windows: clique duas vezes em start.bat)
+3. Ele mostra um link como http://192.168.0.15:3000
+4. Todos que estiverem no MESMO Wi-Fi abrem esse link no navegador (PC ou celular).
+Se não abrir: libere o Node.js no Firewall do Windows (rede privada).
+
+CELULAR
+- Sem app: abra o link no navegador do celular (Chrome) e use "Adicionar à tela inicial" para abrir em tela cheia.
+- App Android: veja android/LEIA-ME-ANDROID.txt.
+- Para jogar com amigos fora da sua casa, o servidor precisa ficar online (hospedagem com Node.js).

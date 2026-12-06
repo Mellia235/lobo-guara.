@@ -1,0 +1,27 @@
+LOBO-GUARÁ NO CERRADO — GUIA PASSO A PASSO (SERVIDOR ONLINE + APP ANDROID)
+
+PARTE 1 — COLOCAR O SERVIDOR NA INTERNET (grátis, 1 vez só)
+1. Crie conta no github.com (grátis).
+2. Clique em "+" > "New repository". Nome: lobo-guara. Deixe "Public". Clique "Create repository".
+3. Clique em "uploading an existing file". Arraste para lá TUDO que está DENTRO da pasta "game"
+   (server.js, package.json, a pasta public...). Clique "Commit changes".
+   IMPORTANTE: o arquivo server.js e a pasta public precisam ficar na raiz do repositório.
+4. Crie conta em render.com (pode entrar com a conta do GitHub; não pede cartão).
+5. No Render: "New +" > "Web Service" > escolha o repositório lobo-guara.
+   Preencha: Language = Node | Build Command = npm install | Start Command = npm start | Instance Type = Free.
+   Clique "Deploy Web Service". Espere ~3 minutos até aparecer "Live".
+6. No topo da página do serviço aparece o endereço, tipo https://lobo-guara-xxxx.onrender.com
+   Abra no navegador: se o jogo abrir, o servidor está no ar! Copie esse endereço.
+   Obs.: no plano grátis o servidor "dorme" após 15 min sem uso; o primeiro acesso demora cerca de 1 minuto.
+
+PARTE 2 — O APP NO ANDROID STUDIO
+1. File > New > New Project > "Empty Views Activity" > Next.
+   Name: Lobo | Package name: com.example.lobo | Language: Kotlin | Minimum SDK: API 24 > Finish.
+2. Abra app/src/main/java/com/example/lobo/MainActivity.kt, apague tudo e cole o conteúdo de android/MainActivity.kt.
+3. Na linha  const val SERVER_URL = "COLE-AQUI-O-ENDERECO"  troque pelo endereço do passo 6, entre aspas.
+4. Abra app/src/main/AndroidManifest.xml, apague tudo e cole o conteúdo de android/AndroidManifest.xml.
+5. Clique em "Sync Now" se aparecer. Para testar: celular com depuração USB, ou emulador, e botão ▶ Run.
+6. Para gerar o APK que você manda pros amigos: Build > Build Bundle(s) / APK(s) > Build APK(s).
+   O arquivo fica em app/build/outputs/apk/debug/app-debug.apk. Mande por WhatsApp/Drive.
+   Quem instalar precisa permitir "instalar de fontes desconhecidas".
+Todos que abrirem o app entram no MESMO servidor, de qualquer lugar com internet.
